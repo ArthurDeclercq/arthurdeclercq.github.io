@@ -266,3 +266,15 @@
   doi: 10.1007/978-1-0716-4832-2_5
   abstract: |-
     Major histocompatibility complex (MHC, or human leukocyte antigen, HLA) peptide ligands can be exploited to develop immunotherapies targeting immunogenic disease-specific immunopeptides, such as virus- or cancer mutation-derived peptides. Liquid chromatography coupled with mass spectrometry (LC-MS)-based immunopeptidomics is the gold standard for identifying MHC ligands. We previously optimized a workflow enabling the identification of more than 10,000 MHC class I ligands per cell line. This process comprises three major steps: (I) a high-recovery immunopeptidome enrichment, (II) an optimized MS acquisition in the timsTOF Pro called Thunder-Data-Dependent Acquisition with Parallel Accumulation-SErial Fragmentation (Thunder-DDA-PASEF), and (III) peptide identification using PEAKS XPro boosted by MS<sup>2</sup>Rescore data-driven rescoring. Here, we describe our workflow for deep-coverage immunopeptidomics step-by-step, from sample preparation to data analysis and validation.
+- title: Finely tuned DDA-PASEF-based immunopeptidomics workflow enhances HLA class I coverage
+  authors: |-
+    Jeewan Babu Rijal ∙ Aurélie Hirschler ∙ Arthur Declercq ∙ Margot Sommer ∙ Charline Keller ∙ Arnaud Jung ∙ Alexandre Burel ∙ Luc-Matthieu Fornecker ∙ Delphine Rolland ∙ Ralf Gabriels ∙ Lennart Martens ∙ Christine Carapito
+  venue_label: Journal
+  venue: bioRxiv
+  date: 2026-11
+  first_author: false
+  url: https://doi.org/10.64898/2026.11.03.761330
+  link_text: View Manuscript
+  doi: 10.64898/2026.11.03.761330
+  abstract: |-
+    Mass spectrometry-based immunopeptidomics is essential for the direct identification of HLA-presented peptides, but its application to low-input and clinical samples remains challenging. In this study, we present an optimized DDA-PASEF-based workflow to improve HLA class I peptide coverage. First, we optimized a magnetic bead-based sample preparation protocol to support analysis from reduced starting material and increase compatibility with automation. We then evaluated LC gradient length and column dimensions to define complementary configurations for high-throughput and high-coverage analysis. For MS acquisition, we fine-tuned key parameters, including ion accumulation time, number of PASEF scans, ion mobility range, and polygon filtering, to improve sensitivity while maintaining a suitable cycle time and limiting pre-CID truncations. The customized polygon filter improved the detection of singly charged HLA class I peptides, thereby broadening the identified immunopeptide repertoire. Finally, TIMS²Rescore was integrated to improve confidence in peptide identification. Overall, this optimized workflow improves HLA class I immunopeptide coverage across different sample types, even from low injected sample amounts, supporting its future applicability to clinically relevant samples.
