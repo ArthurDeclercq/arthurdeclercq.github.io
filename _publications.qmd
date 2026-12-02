@@ -450,3 +450,23 @@
       </div>
     </div>
     <div class="divider"></div>
+    <div class="publication-item" data-year="2026-11" data-first-author="false">
+      <h3 class="publication-title">Finely tuned DDA-PASEF-based immunopeptidomics workflow enhances HLA class I coverage</h3>
+      <p class="publication-authors">
+        <strong>Authors:</strong> Jeewan Babu Rijal ∙ Aurélie Hirschler ∙ Arthur Declercq ∙ Margot Sommer ∙ Charline Keller ∙ Arnaud Jung ∙ Alexandre Burel ∙ Luc-Matthieu Fornecker ∙ Delphine Rolland ∙ Ralf Gabriels ∙ Lennart Martens ∙ Christine Carapito
+      </p>
+      <p class="publication-journal">
+        <strong>Journal:</strong> bioRxiv<span>|</span> <strong>Year:</strong> November 2026 <span>|</span>
+        <span class="abstract-container" onclick="toggleAbstract(this)">
+          Abstract
+          <img src="icons/document.png" alt="abstract Icon" class="abstract-icon">
+        </span>
+      </p>
+      <div class="abstract">
+        <p class="abstract-text">Mass spectrometry-based immunopeptidomics is essential for the direct identification of HLA-presented peptides, but its application to low-input and clinical samples remains challenging. In this study, we present an optimized DDA-PASEF-based workflow to improve HLA class I peptide coverage. First, we optimized a magnetic bead-based sample preparation protocol to support analysis from reduced starting material and increase compatibility with automation. We then evaluated LC gradient length and column dimensions to define complementary configurations for high-throughput and high-coverage analysis. For MS acquisition, we fine-tuned key parameters, including ion accumulation time, number of PASEF scans, ion mobility range, and polygon filtering, to improve sensitivity while maintaining a suitable cycle time and limiting pre-CID truncations. The customized polygon filter improved the detection of singly charged HLA class I peptides, thereby broadening the identified immunopeptide repertoire. Finally, TIMS²Rescore was integrated to improve confidence in peptide identification. Overall, this optimized workflow improves HLA class I immunopeptide coverage across different sample types, even from low injected sample amounts, supporting its future applicability to clinically relevant samples.</p>
+        <a href="https://doi.org/10.64898/2026.11.03.761330" target="_blank" class="manuscript-link">
+          View Manuscript
+        </a>
+      </div>
+    </div>
+    <div class="divider"></div>
